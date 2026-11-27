@@ -22,6 +22,15 @@ CLI help (`rkflash.exe --help`):
 - Resets the device after flashing (optional); optional full flash erase before writing
 - Re-plugging a device automatically triggers flashing again
 
+## Tested Platforms
+
+| SoC | Storage |
+| --- | --- |
+| RV1106 | eMMC, SPI NAND Flash |
+| RV1126B | eMMC |
+
+Other SoCs are pending testing.
+
 ## Project Layout
 
 ```
