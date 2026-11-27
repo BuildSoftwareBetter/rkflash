@@ -113,4 +113,8 @@ DownloadBoot -> WaitLoader -> EraseFlash -> WriteParameter -> WriteImage -> Rese
 ## Notes
 
 - The transport layer uses the official Rockchip `rockusb.sys` driver and issues `DeviceIoControl` directly to the USB device interface; libusb is not required. See [rockusb_ioctl.md](rockusb_ioctl.md) for interface details.
-- This project is based on rockchip-linux/rkdeveloptool; see `rkdeveloptool/license.txt` for the license.
+- This project is based on [rockchip-linux/rkdeveloptool](https://github.com/rockchip-linux/rkdeveloptool); see `rkdeveloptool/license.txt` for the upstream license.
+
+## License
+
+This project is released under **GPL-2.0-or-later** (GNU General Public License v2.0 or later). See [LICENSE](LICENSE) for the full text.

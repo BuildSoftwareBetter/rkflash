@@ -113,4 +113,8 @@ DownloadBoot -> WaitLoader -> EraseFlash -> WriteParameter -> WriteImage -> Rese
 ## 说明
 
 - 传输层使用 Rockchip 官方 `rockusb.sys`，直接对 USB 设备接口下发 `DeviceIoControl`，无需 libusb；协议细节见 [rockusb_ioctl.md](rockusb_ioctl.md)。
-- 本项目基于 rockchip-linux/rkdeveloptool，许可证见 `rkdeveloptool/license.txt`。
+- 本项目基于 [rockchip-linux/rkdeveloptool](https://github.com/rockchip-linux/rkdeveloptool)，上游许可证见 `rkdeveloptool/license.txt`。
+
+## 许可证
+
+本项目以 **GPL-2.0-or-later**（GNU 通用公共许可证 v2.0 或更高版本）发布，完整条款见 [LICENSE](LICENSE)。
