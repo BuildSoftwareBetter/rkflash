@@ -1,5 +1,7 @@
 # rkflash — Rockchip 多设备自动烧录工具
 
+[English](README_en.md) | 简体中文
+
 基于 [rkdeveloptool](https://github.com/rockchip-linux/rkdeveloptool) 核心通信/镜像类实现的 Windows 批量烧录工具：自动发现设备、多设备并行烧录、插入即烧。提供图形界面与命令行两种入口。
 
 ## 截图
@@ -26,7 +28,7 @@
 build.ps1                 构建脚本
 rkflash/                  rkflash 源码（BatchFlash 核心、命令行、GUI）
 rkdeveloptool/            上游 rkdeveloptool 源码（通信与镜像处理类）
-build_rk/                 预编译产物（exe 与 config.h，随仓库提供）
+build_rk/                 构建输出目录（已 gitignore）
 fw/                       烧录测试固件（已 gitignore）
 docs/images/              README 截图
 rockusb_ioctl.md          rockusb.sys 传输层逆向结论
